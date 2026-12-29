@@ -1,16 +1,13 @@
-/*
-Clase 21 - Strings
-Vídeo: https://youtu.be/1glVfFxj8a4?t=6565
-*/
 
 // Strings (cadenas de texto)
 
 // Concatenación
 
 let myName = "Brais"
-let greeting = "Hola, " + myName + "!"
-console.log(greeting)
-console.log(typeof greeting)
+let greeting = "Hola"
+console.log(greeting +" " + greeting)
+console.log(myName, greeting)
+console.log(`${myName} ${greeting}`) // igual a f-string de python
 
 // Longitud
 
@@ -35,6 +32,9 @@ console.log (greeting.split ()) // Divide el string en un array (lista); con com
 console.log (greeting.charAt (2))  // Devuelve el caracter en la posición indicada
 console.log (greeting.endsWith ("!")) // Devuelve true si el string termina con el caracter indicado
 console.log (greeting.startsWith ("h")) // Devuelve true si el string empieza con el caracter indicado
+console.log(greeting.trim()) // elimina espacion a ambos lados
+console.log(greeting.trimStart()) // elimina espacio al inicio
+console.log(greeting.trimEnd()) // elimina espacio al final
 
 // Template literals (plantillas literales)
 

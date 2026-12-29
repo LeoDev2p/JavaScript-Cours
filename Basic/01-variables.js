@@ -1,9 +1,5 @@
-/*
-Clase 16 - Variables
-Vídeo: https://youtu.be/1glVfFxj8a4?t=3049
-*/
 
-// var
+// var -> Antiguo
 
 var helloWorld = "¡Hola, JavaScript!"
 console.log(helloWorld)
@@ -11,7 +7,7 @@ console.log(helloWorld)
 helloWorld = "¡Hola de nuevo, JavaScript!"
 console.log(helloWorld)
 
-// let
+// let - Nuevo y moderno
 
 let helloWorld2 = "¡Hola, JavaScript 2!"
 console.log(helloWorld2)
